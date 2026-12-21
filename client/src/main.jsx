@@ -8,7 +8,7 @@ import { CartProvider } from './context/Cart.jsx';
 import { WishlistProvider } from './context/Wishlist.jsx';
 import './styles/customer.css';
 import './styles/admin.css';
-
+import './styles/mobile.css';
 ReactDOM.createRoot(document.getElementById('root')).render(
   <React.StrictMode>
     <BrowserRouter>

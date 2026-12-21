@@ -1,0 +1,59 @@
+/* ===== Mobile responsiveness (import AFTER customer.css and admin.css) ===== */
+img{max-width:100%}
+
+@media(max-width:860px){
+  .shop-layout,.detail,.checkout,.dash-layout,.admin-shell{grid-template-columns:minmax(0,1fr)}
+  .dash-main,.detail-info,.admin-main{min-width:0}
+  .admin-shell{align-content:start}
+  .admin-side{position:static;height:auto;min-height:0}
+
+  /* keep Home / Shop / Offers visible */
+  .main-nav{display:flex;order:4;width:100%;gap:20px;overflow-x:auto}
+
+  /* dashboard menu becomes one swipeable row */
+  .dash-layout{gap:14px}
+  .dash-side{flex-direction:row;overflow-x:auto;align-items:center}
+  .dash-side a,.dash-side .link{white-space:nowrap;flex:none}
+  .dash-user{display:none}
+
+  /* wide tables scroll sideways instead of stretching the page */
+  .dash-main .table{display:block;overflow-x:auto}
+  .table th,.table td,.a-table th,.a-table td{white-space:nowrap}
+
+  /* admin menu becomes one swipeable row */
+  .admin-side{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;align-items:center;padding:8px}
+  .admin-side a{white-space:nowrap;flex:none}
+  .admin-brand{padding:6px 10px;white-space:nowrap}
+  .admin-side-foot{margin:0 0 0 auto;flex:none;flex-direction:row;align-items:center}
+  .admin-side-foot small{display:none}
+  .admin-main{padding:14px}
+}
+
+@media(max-width:600px){
+  /* 16px stops phones zooming in when a field is tapped */
+  input,select,textarea,.admin-app input,.admin-app select,.admin-app textarea{font-size:16px}
+
+  .container{padding:0 12px}
+  .main{padding-top:14px}
+  .header-row{gap:8px}
+  .logo{font-size:20px}
+
+  .hero{min-height:200px;margin-bottom:20px}
+  .hero-text{padding:18px}
+  .hero h1{font-size:24px}.hero p{font-size:14px}
+
+  /* two products per row */
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .pc-body{padding:8px;gap:6px;font-size:14px}
+  .pc-body .opt-label{width:100%}
+  .pc-body .price{flex-wrap:wrap}
+  .pc-body .btn{padding:8px 6px;font-size:13px}
+
+  .thumbs{overflow-x:auto}.thumbs img{flex:none}
+  .stat-row,.a-cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .result-card,.auth-card{margin:16px auto;padding:20px}
+  .footer-grid{grid-template-columns:1fr;gap:14px}
+  .toasts{left:12px;right:12px;top:12px}.toast{max-width:none}
+  .a-filters input,.a-filters select{width:100%;min-width:0}
+  .a-head{flex-wrap:wrap;gap:8px}
+}
